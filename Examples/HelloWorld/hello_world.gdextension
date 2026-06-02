@@ -1,0 +1,10 @@
+[configuration]
+
+entry_symbol = "hello_extension_entry"
+compatibility_minimum = "4.6"
+
+[libraries]
+linux.debug = "res://bin/libhello_world.so"
+linux.release = "res://bin/libhello_world.so"
+windows.debug = "res://bin/libhello_world.dll"
+windows.release = "res://bin/libhello_world.dll"
